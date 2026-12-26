@@ -37,6 +37,14 @@ export const aboutContent = {
   highlights: ["Python (NumPy, Pandas)", "SQL", "Excel", "Statistics", "Power BI"],
 };
 
+// Optional self-introduction video — leave youtubeUrl empty to hide this section.
+export const introVideo = {
+  badge: "Meet Me",
+  heading: "Watch My Introduction",
+  description: "A quick hello and overview of my journey into data analytics.",
+  youtubeUrl: "https://youtube.com/shorts/zBwu_TzFrdA?feature=share",
+};
+
 export const skillRows = [
   { label: "Programming", items: ["Python"] },
   { label: "Databases", items: ["SQL"] },
