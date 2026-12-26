@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { aboutContent, personalInfo, skillRows } from '../data/portfolioData';
+import { aboutContent, skillRows } from '../data/portfolioData';
 
 // Register ScrollTrigger once at module scope.
 gsap.registerPlugin(ScrollTrigger);
@@ -211,7 +211,7 @@ export default function About() {
             {aboutPortraitSrc ? (
               <img
                 src={aboutPortraitSrc}
-                alt={`${personalInfo.name} — portrait`}
+                alt="Deepa Naik — Data Analyst, TAP Academy student"
                 className="h-auto w-[190px] object-contain sm:w-[220px] lg:w-[260px]"
                 style={{
                   filter: 'drop-shadow(0 30px 50px rgba(0,0,0,0.7))',
